@@ -1,0 +1,27 @@
+package IPL_TEAMS;
+
+import java.util.HashMap;
+import java.util.Map;
+
+public class test {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		Map<Integer, players> playersMap = new HashMap<>();
+		playersMap.put(18, new players("Virat Kohli", 18, 12345, "Batter", "RCB"));
+        playersMap.put(10, new players("Phil Salt", 10, 1100, "Wicketkeeper", "RCB"));
+        playersMap.put(20, new players("Rajat Patidar", 20, 900, "Batter", "RCB"));
+        playersMap.put(7, new players("Liam Livingstone", 7, 800, "All-rounder", "RCB"));
+        playersMap.put(33, new players("Glenn Maxwell", 33, 3500, "All-rounder", "RCB"));
+        playersMap.put(17, new players("Faf du Plessis", 17, 4000, "Batter", "RCB"));
+        playersMap.put(99, new players("Dinesh Karthik", 99, 4500, "Wicketkeeper", "RCB"));
+        playersMap.put(25, new players("Mohammed Siraj", 25, 200, "Bowler", "RCB"));
+        playersMap.put(96, new players("Wanindu Hasaranga", 96, 700, "All-rounder", "RCB"));
+        playersMap.put(45, new players("Harshal Patel", 45, 300, "Bowler", "RCB"));
+        for (Map.Entry<Integer, players> entry : playersMap.entrySet()) {
+            System.out.println("RCB " + entry.getKey() + " -> " + entry.getValue());
+        }
+	}
+
+}

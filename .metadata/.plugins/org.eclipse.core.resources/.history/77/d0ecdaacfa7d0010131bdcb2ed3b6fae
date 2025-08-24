@@ -1,0 +1,54 @@
+package IPL_TEAMS;
+
+public class rcb {
+	 private String name;
+	 private int jr_number;
+	 private int runs;
+	 private String spacilization;
+	 private String team_name;
+	public rcb(String name, int jr_number, int runs, String spacilization, String team_name) {
+		super();
+		this.name = name;
+		this.jr_number = jr_number;
+		this.runs = runs;
+		this.spacilization = spacilization;
+		this.team_name = team_name;
+	}
+	
+	public String getName() {
+		return name;
+	}
+	public void setName(String name) {
+		this.name = name;
+	}
+	public int getJr_number() {
+		return jr_number;
+	}
+	public void setJr_number(int jr_number) {
+		this.jr_number = jr_number;
+	}
+	public int getRuns() {
+		return runs;
+	}
+	public void setRuns(int runs) {
+		this.runs = runs;
+	}
+	public String getSpacilization() {
+		return spacilization;
+	}
+	public void setSpacilization(String spacilization) {
+		this.spacilization = spacilization;
+	}
+	public String getTeam_name() {
+		return team_name;
+	}
+	public void setTeam_name(String team_name) {
+		this.team_name = team_name;
+	}
+	@Override
+	public String toString() {
+		return "rcb [name=" + name + ", jr_number=" + jr_number + ", runs=" + runs + ", spacilization=" + spacilization
+				+ ", team_name=" + team_name + "]";
+	}
+}
+

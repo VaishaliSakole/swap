@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename compilation unit &apos;vowels.vowels.java&apos; to &apos;count_vowels.java&apos;&#x0D;&#x0A;- Original project: &apos;string_important_question1&apos;&#x0D;&#x0A;- Original element: &apos;vowels.vowels.java&apos;&#x0D;&#x0A;- Renamed element: &apos;vowels.count_vowels.java&apos;" description="Rename compilation unit &apos;vowels.java&apos;" flags="2" id="org.eclipse.jdt.ui.rename.compilationunit" input="/src&lt;vowels{vowels.java" name="count_vowels.java" references="false" stamp="1754276032744" version="1.0"/>
+</session>

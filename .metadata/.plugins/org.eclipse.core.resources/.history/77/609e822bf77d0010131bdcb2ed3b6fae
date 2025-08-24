@@ -1,0 +1,87 @@
+package IPL_TEAMS;
+
+import java.util.HashMap;
+import java.util.Map;
+
+public class test {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+        System.out.print("-----------------------RCB---------------------");
+
+		Map<Integer, players> playersMap = new HashMap<>();
+		playersMap.put(18, new players("Virat Kohli", 18, 12345, "Batter", "RCB"));
+        playersMap.put(10, new players("Phil Salt", 10, 1100, "Wicketkeeper", "RCB"));
+        playersMap.put(20, new players("Rajat Patidar", 20, 900, "Batter", "RCB"));
+        playersMap.put(7, new players("Liam Livingstone", 7, 800, "All-rounder", "RCB"));
+        playersMap.put(33, new players("Glenn Maxwell", 33, 3500, "All-rounder", "RCB"));
+        playersMap.put(17, new players("Faf du Plessis", 17, 4000, "Batter", "RCB"));
+        playersMap.put(99, new players("Dinesh Karthik", 99, 4500, "Wicketkeeper", "RCB"));
+        playersMap.put(25, new players("Mohammed Siraj", 25, 200, "Bowler", "RCB"));
+        playersMap.put(96, new players("Wanindu Hasaranga", 96, 700, "All-rounder", "RCB"));
+        playersMap.put(45, new players("Harshal Patel", 45, 300, "Bowler", "RCB"));
+        for (Map.Entry<Integer, players> entry : playersMap.entrySet()) {
+            System.out.println("RCB " + entry.getKey() + " -> " + entry.getValue());
+        }
+        System.err.println("find the name and runs whose greater than 800");
+            for (Map.Entry<Integer, players> Entry : playersMap.entrySet()) {
+                players p = Entry.getValue();
+                if (p.getRuns() > 800) {
+                    System.out.println("Name: "+"------>"+p.getName()+"  "+"runs: "+"------->"+p.getRuns());
+                }
+            }
+            
+           
+            System.out.print("-----------------------CSK---------------------");
+            Map<Integer,players>playersMap1=new HashMap<>();
+            playersMap.put(7, new players("MS Dhoni", 7, 5000, "Wicketkeeper", "CSK"));
+            playersMap.put(31, new players("Ruturaj Gaikwad", 31, 1800, "Batter", "CSK"));
+            playersMap.put(3, new players("Moeen Ali", 3, 1000, "All-rounder", "CSK"));
+            playersMap.put(33, new players("Ravindra Jadeja", 33, 2500, "All-rounder", "CSK"));
+            playersMap.put(99, new players("Devon Conway", 99, 800, "Batter", "CSK"));
+            playersMap.put(90, new players("Shivam Dube", 90, 1200, "All-rounder", "CSK"));
+            playersMap.put(55, new players("Deepak Chahar", 55, 200, "Bowler", "CSK"));
+            playersMap.put(11, new players("Matheesa Pathirana", 11, 100, "Bowler", "CSK"));
+            playersMap.put(8, new players("Ben Stokes", 8, 2500, "All-rounder", "CSK"));
+            playersMap.put(18, new players("Ambati Rayudu", 18, 4000, "Batter", "CSK"));
+            
+            
+            for (Map.Entry<Integer, players> entry : playersMap.entrySet()) {
+                System.out.println("CSK " + entry.getKey() + " -> " + entry.getValue());
+            }
+            System.err.println("find the name and runs whose greater than 1000");
+                for (Map.Entry<Integer, players> Entry : playersMap.entrySet()) {
+                    players p = Entry.getValue();
+                    if (p.getRuns() > 1000) {
+                        System.out.println("Name: "+"------->"+p.getName()+"  "+"runs: "+"------->"+p.getRuns());
+                    }
+                }
+                System.out.print("-----------------------GT---------------------");
+
+                Map<Integer,players>playersMap2=new HashMap<>();
+                playersMap2.put(33, new players("Shubman Gill", 33, 2800, "Batter", "GT"));
+                playersMap2.put(7, new players("Wriddhiman Saha", 7, 2500, "Wicketkeeper", "GT"));
+                playersMap2.put(1, new players("Hardik Pandya", 1, 2300, "All-rounder", "GT"));
+                playersMap2.put(17, new players("David Miller", 17, 2600, "Batter", "GT"));
+                playersMap2.put(21, new players("Rahul Tewatia", 21, 1200, "All-rounder", "GT"));
+                playersMap2.put(99, new players("Rashid Khan", 99, 800, "All-rounder", "GT"));
+                playersMap2.put(14, new players("Mohammed Shami", 14, 300, "Bowler", "GT"));
+                playersMap2.put(9, new players("Alzarri Joseph", 9, 200, "Bowler", "GT"));
+                playersMap2.put(27, new players("Sai Sudharsan", 27, 700, "Batter", "GT"));
+                playersMap2.put(5, new players("Kane Williamson", 5, 3500, "Batter", "GT"));
+                
+                
+                for (Map.Entry<Integer, players> entry : playersMap.entrySet()) {
+                    System.out.println("GT " + entry.getKey() + " -> " + entry.getValue());
+                }
+                System.err.print("who are all rounder find the jr number");
+                for (Map.Entry<Integer, players> entry : playersMap.entrySet()) {
+                    players p = entry.getValue();
+                    if (p.getSpacilization().equalsIgnoreCase("All-rounder")) {
+                        System.out.println("Jersey Number: " + p.getJr_number());
+                    }
+                } 
+                
+            }
+        }
+	

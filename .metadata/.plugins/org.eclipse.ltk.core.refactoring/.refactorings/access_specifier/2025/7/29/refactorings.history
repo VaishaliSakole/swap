@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename compilation unit &apos;com.tka.july15.a.java&apos; to &apos;access.java&apos;&#x0D;&#x0A;- Original project: &apos;access_specifier&apos;&#x0D;&#x0A;- Original element: &apos;com.tka.july15.a.java&apos;&#x0D;&#x0A;- Renamed element: &apos;com.tka.july15.access.java&apos;" description="Rename compilation unit &apos;a.java&apos;" flags="2" id="org.eclipse.jdt.ui.rename.compilationunit" input="/src&lt;com.tka.july15{a.java" name="access.java" references="false" stamp="1752582720444" version="1.0"/>
+</session>

@@ -1,0 +1,23 @@
+package com.tka.augast22;
+
+import java.io.FileNotFoundException;
+import java.io.FileOutputStream;
+
+public class test {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+String path= "C:\\Users\\aishw\\OneDrive\\Desktop\\filehandling\\db.txt.txt";
+ 
+try {
+FileOutputStream fo= new FileOutputStream(path);
+ System.out.println(" file openned successfully in writing mode");
+ objectOutputStream foo=new  objectOutputStream(fo);
+	}
+catch(FileNotFoundException e) {
+	e.printStackTrace();
+}
+	
+}
+
+}

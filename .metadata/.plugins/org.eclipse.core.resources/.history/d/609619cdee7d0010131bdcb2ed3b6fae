@@ -1,0 +1,9 @@
+package IPL_TEAMS;
+
+public class rcb {
+	 private String name;
+	 private int jr_number;
+	 private int runs;
+	 private String spacilization;
+	 private String team_name;
+}

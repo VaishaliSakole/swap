@@ -1,0 +1,26 @@
+package com.tka.aug23;
+
+public class test {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		myinterface obj=new myinterface() {
+			@Override
+			public int compute(int n1,int n2) {
+				return n1+n2;
+			
+			}};
+		System.out.println(obj.compute(10, 20));
+		
+		
+		myinterface obj2=new myinterface() {
+			@Override
+			public int compute(int n1,int n2) {
+				return n1*n2;
+			
+			}};
+		System.out.println(obj2.compute(10, 20));
+
+	}
+
+}

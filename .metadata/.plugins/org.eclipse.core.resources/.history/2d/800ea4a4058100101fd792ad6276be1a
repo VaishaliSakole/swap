@@ -1,0 +1,15 @@
+package com.tka.aug24;
+
+public class test {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		arithmaticoperation ac=new arithmaticoperation() {
+		@Override
+		public int arithmaticoperation(int a,int b) {
+			return a+b;
+		}};
+		}
+	}
+
+}

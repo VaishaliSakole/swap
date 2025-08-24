@@ -1,0 +1,12 @@
+package lavel2;
+
+import java.util.Map;
+
+public class level {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+ Map<Integer,Student>studentdb=new HashMap<>();
+	}
+
+}

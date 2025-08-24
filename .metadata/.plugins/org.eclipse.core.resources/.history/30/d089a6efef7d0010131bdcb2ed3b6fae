@@ -1,0 +1,10 @@
+package IPL_TEAMS;
+
+public class players {
+private String name;
+private int jr_number;
+private int runs;
+private String spacilizaiton;
+private String team_name;
+
+}

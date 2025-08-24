@@ -1,0 +1,15 @@
+package IPL_TEAMS;
+
+import java.util.HashMap;
+import java.util.Map;
+
+public class test {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		Map<Integer, players> playersMap = new HashMap<>();
+		
+	}
+
+}

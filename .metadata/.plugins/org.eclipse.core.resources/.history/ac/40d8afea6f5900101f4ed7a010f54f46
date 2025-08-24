@@ -1,0 +1,15 @@
+package com.tka.july5;
+
+public class primenumber {
+   boolean isprime(int number) {
+	
+	  for(int i=2;i<=number;i++) {
+		  if(number%i==0) {
+			 return false;
+	  }
+	  }
+	  return true;
+  }
+}
+
+

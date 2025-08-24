@@ -1,0 +1,11 @@
+package IPL_TEAMS;
+
+public class test {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+ players rcb=new players("virat",18,12345,"batter","rcb");
+	}
+
+}
